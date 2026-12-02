@@ -7,9 +7,9 @@ Seven products are registered in `src/data/products.json`: Client Console, Dispa
 ## Production status — 2026-12-02
 
 - Vercel project: `planetx-saas-hub` · production domain: `saas.planet-x.co`.
-- Production deployment: `dpl_Cu2FF21HZ1Hp4ftSPhpebYdJBT68` · READY · built from GitHub `main` commit `773d694ded66320cf613d84fb0433231a488c4ae`.
+- Production deployment: `dpl_8omsGF3WpAgQphozJoPCJqLj2Bnr` · READY · built from GitHub `main` commit `7d2ee24aac0a552cd0ba128dd96e111a2a0ad930` (PR #4 merged).
 - Read-only browser QA confirmed all seven cards use branded homepage, app and pricing links; all seven branded homepages load; `robots.txt` and `sitemap.xml` load.
-- Current source declares the Hub canonical as `https://saas.planet-x.co/`; the browser audit reported `https://www.planet-x.co/apps`. Re-check raw production HTML before declaring canonical fully reconciled.
+- Post-merge live metadata verification confirms the Hub canonical, Open Graph URL and Twitter URL all resolve to `https://saas.planet-x.co/`; `robots.txt` and `sitemap.xml` are reachable.
 - RelayDesk and StatusPost branded domains are assigned and verified: `relaydesk.planet-x.co`, `statuspost.planet-x.co`.
 
 ## Source boundaries
@@ -18,9 +18,9 @@ This repository contains the **directory only**. The seven individual applicatio
 
 ## Outstanding release-quality work
 
-- FormForge and CrateKeys: branded domains are live, but their deployed canonical/Open Graph/robots/sitemap output still needs a tested source-level patch in each independent app.
-- RelayDesk: approved public plan pricing/trial details are missing from its branded pricing page.
-- StatusPost: annual Team pricing/trial disclosure should be made explicit on the public pricing page.
+- FormForge, CrateKeys, RelayDesk and StatusPost: public homepage canonical/Open Graph URLs still point at their `*.vercel.app` aliases rather than the branded domains. The portable FormForge/CrateKeys patch is staged in `ops/seo/`; RelayDesk and StatusPost need the same source-level treatment.
+- FormForge, CrateKeys, RelayDesk and StatusPost: public pricing pages show Free and monthly paid plans plus the approved 14-day payment-method-required trial, but do not currently display the approved annual price. Client Console, DispatchLoop and Ledgerloop show monthly and annual prices.
+- Google Search Console: GSC Wizard access is subscription-gated; sitemap submission, indexing and Google-selected canonical remain unverified.
 - Google Search Console: GSC Wizard access is subscription-gated; sitemap submission, indexing and Google-selected canonical remain unverified.
 
 ## Documentation
