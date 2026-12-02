@@ -21,7 +21,6 @@ This repository contains the **directory only**. The seven individual applicatio
 - FormForge, CrateKeys, RelayDesk and StatusPost: public homepage canonical/Open Graph URLs still point at their `*.vercel.app` aliases rather than the branded domains. The portable FormForge/CrateKeys patch is staged in `ops/seo/`; RelayDesk and StatusPost need the same source-level treatment.
 - FormForge, CrateKeys, RelayDesk and StatusPost: public pricing pages show Free and monthly paid plans plus the approved 14-day payment-method-required trial, but do not currently display the approved annual price. Client Console, DispatchLoop and Ledgerloop show monthly and annual prices.
 - Google Search Console: GSC Wizard access is subscription-gated; sitemap submission, indexing and Google-selected canonical remain unverified.
-- Google Search Console: GSC Wizard access is subscription-gated; sitemap submission, indexing and Google-selected canonical remain unverified.
 
 ## Documentation
 
