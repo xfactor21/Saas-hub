@@ -123,7 +123,7 @@
     "monthly": 29,
     "annual": 290,
     "free": "Free: 2 agents, 100 tickets/month",
-    "trial": "14-day Team trial"
+    "trial": "14-day Team trial; payment method required"
   },
   {
     "id": "statuspost",
@@ -144,6 +144,6 @@
     "monthly": 29,
     "annual": 290,
     "free": "Hobby: 3 monitors, 25 subscribers",
-    "trial": "14-day Team trial"
+    "trial": "14-day Team trial; payment method required"
   }
 ]
