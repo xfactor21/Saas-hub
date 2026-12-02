@@ -2,7 +2,7 @@
 
 **Scope:** This is a tested portable patch for each *independent* application, not application source code. It is deliberately stored in the SaaS Hub operations folder and is not imported into the Hub's Astro build.
 
-Both apps have working branded domains but their Vite prerender builds originally generate `planetx-*.vercel.app` in public page canonical URLs, Open Graph tags, JSON-LD, robots and sitemaps. Google may prefer the alias instead of the branded address.
+Both apps have working branded domains, but the current production homepage canonical and Open Graph URLs still use their `planetx-*.vercel.app` aliases. The patch normalizes generated HTML, XML and text files to the branded domain and validates canonical, `og:url`, JSON-LD, robots and sitemap output.
 
 ## Implementation per app
 
@@ -19,9 +19,9 @@ Both apps have working branded domains but their Vite prerender builds originall
 - CrateKeys: https://cratekeys.planet-x.co/
 - Their source repositories are not in the connected GitHub installation; do not move entire apps into `xfactor21/Planetx` or this Hub repo.
 
-## Deployment blocker
+## Deployment blocker — current state (2026-12-02)
 
-The Vercel API rejected a preview deployment with `402 api-deployments-free-per-day` and a 24-hour retry restriction. This is a platform quota, not a passing build. Reattempt deployment from each application's own source once quota is lifted. Do **not** claim the fix is live until tested against the real production page.
+The individual app Vercel projects do not have GitHub repositories connected. Their production source is available only as Vercel deployment snapshots; this public Hub repository intentionally contains directory code and reusable ops documentation, not application runtime source. The SEO patch is therefore staged but not installed. To ship safely, establish private source repositories for the affected apps, connect each Vercel project through its normal Git integration, then open source-level PRs and preview-test the full app. A file-only Vercel preview test against FormForge failed with `ENOENT` because it did not include the complete source tree; it did not receive a production alias and did not change production. Do not use partial-source deployments or claim the fix is live.
 
 ## Search visibility
 

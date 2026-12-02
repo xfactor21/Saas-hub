@@ -9,8 +9,8 @@
 
 - The seven branded product domains below are assigned to their Vercel production deployments. A read-only browser check on 2 December confirmed all seven homepages and all seven `/pricing` routes load, and the Hub's seven Explore/Open App/Pricing links use the branded domains.
 - The Hub is the public directory only. It is not a unified account, shared checkout, or single billing portal. Never promise cross-app SSO or one subscription for all products.
-- Prices below are the owner-approved commercial prices recorded in the product system and the Hub registry. The public pricing-page audit found disclosure gaps for RelayDesk and StatusPost, and a trial-disclosure gap for FormForge. Treat the approved prices as commercial truth, but do not claim a pricing page displays terms it does not visibly show.
-- The public Hub source is in [xfactor21/Saas-hub](https://github.com/xfactor21/Saas-hub). The Hub production deployment is READY from `main` commit `773d694ded66320cf613d84fb0433231a488c4ae`, deployment `dpl_Cu2FF21HZ1Hp4ftSPhpebYdJBT68`.
+- Prices below are the owner-approved commercial prices recorded in the product system and the Hub registry. A fresh live audit confirmed all seven public pricing routes are reachable. Client Console, DispatchLoop and Ledgerloop show monthly and annual prices. FormForge, CrateKeys, RelayDesk and StatusPost show their Free plan, monthly paid price and approved 14-day trial (payment method required), but their annual prices are not visible on the public pricing pages yet. Do not claim annual pricing is displayed there until corrected.
+- The public Hub source is in [xfactor21/Saas-hub](https://github.com/xfactor21/Saas-hub). PR #4 is merged. The current Hub production deployment is READY from `main` commit `7d2ee24aac0a552cd0ba128dd96e111a2a0ad930`, deployment `dpl_8omsGF3WpAgQphozJoPCJqLj2Bnr`.
 - The seven app Vercel projects do not currently expose a connected GitHub repository. Their live production source is available as Vercel deployment snapshots; do not describe the individual app code as synced to GitHub main. Do not put these application sources in this public Hub repository.
 - Search Console verification/indexing has not been completed: the connected GSC Wizard subscription is inactive. Do not claim rankings, indexing, AI search inclusion, or sitemap submission as verified.
 
@@ -26,7 +26,7 @@
 | RelayDesk | https://relaydesk.planet-x.co/ | Small support teams managing ticket-based customer email | 2 agents / 100 tickets per month | Team: $29/month or $290/year |
 | StatusPost | https://statuspost.planet-x.co/ | SaaS, API and online-service operators | Hobby: 3 monitors / 25 subscribers | Team: $29/month or $290/year |
 
-**Trial terms:** FormForge Pro, CrateKeys Studio, RelayDesk Team and StatusPost Team have owner-approved 14-day trials that collect a payment method first. The FormForge public pricing page did not disclose the trial during the 2 December check. RelayDesk's public pricing page did not display the approved plan pricing/trial details. StatusPost showed $29/month; the annual price was not explicitly visible in the browser check. Do not invent trial or renewal copy: link to the relevant pricing page and use only terms visibly disclosed there until those pages are corrected.
+**Trial terms:** FormForge Pro, CrateKeys Studio, RelayDesk Team and StatusPost Team have owner-approved 14-day trials that collect a payment method first. The live pricing pages for all four now visibly disclose the trial and payment-method requirement. Their annual prices remain absent from the public pricing pages, although the approved annual amounts are recorded in the portfolio registry and Hub cards. Do not imply that an annual plan is currently selectable on those four pages until the page UI is updated.
 
 ## 3. Product briefs and targeted marketing
 
@@ -117,7 +117,7 @@
 **Domain:** https://formforge.planet-x.co/  
 **Open workspace:** https://formforge.planet-x.co/#/app  
 **Pricing:** https://formforge.planet-x.co/pricing  
-**Price:** Free plan: 3 forms and 100 accepted responses/month. Pro: $19/month or $190/year. Approved Pro trial: 14 days, payment method required; the public pricing page did not visibly disclose this during the 2 December check.
+**Price:** Free plan: 3 forms and 100 accepted responses/month. Pro: $19/month or $190/year. Approved Pro trial: 14 days, payment method required; the public pricing page now visibly discloses the trial. The approved $190/year option is not yet displayed on that page.
 
 **What it does:** Builds forms that adapt to answers, validates submissions, collects responses and applies explainable rules to route or tag them.
 
@@ -171,7 +171,7 @@
 **Domain:** https://relaydesk.planet-x.co/  
 **Open workspace:** https://relaydesk.planet-x.co/#/app  
 **Pricing:** https://relaydesk.planet-x.co/pricing  
-**Price:** Free: 2 agents and 100 tickets/month. Team: $29/month or $290/year. Approved Team trial: 14 days, payment method required. **Public pricing page gap:** the branded pricing route loaded, but did not display the approved price/free/trial details during the 2 December check. Fix that page before paid campaigns.
+**Price:** Free: 2 agents and 100 tickets/month. Team: $29/month or $290/year. Approved Team trial: 14 days, payment method required; the public page now displays Free, $29/month and the trial. The approved $290/year option is not yet displayed on that page.
 
 **What it does:** Turns customer email into a shared support queue with ticket ownership, priority, SLA clocks, private notes and a customer portal.
 
@@ -192,14 +192,14 @@
 
 **Search themes:** shared support inbox; ticketing software for small teams; customer support portal; SLA ticket tracking.
 
-**Important delivery caveat:** shared Resend Free capacity is 100 emails/day and 3,000/month across services. Do not promise instant high-volume sends or a 1,000-subscriber broadcast. Known quota rejections defer safely; an upgrade is an owner decision after the first positive live invoice. Do not advertise the trial until the public pricing page discloses it.
+**Important delivery caveat:** shared Resend Free capacity is 100 emails/day and 3,000/month across services. Do not promise instant high-volume sends or a 1,000-subscriber broadcast. Known quota rejections defer safely; an upgrade is an owner decision after the first positive live invoice. The trial is disclosed on the public page; the approved annual price is not yet displayed.
 
 ### StatusPost — uptime monitoring and incident communication
 
 **Domain:** https://statuspost.planet-x.co/  
 **Open workspace:** https://statuspost.planet-x.co/#/app  
 **Pricing:** https://statuspost.planet-x.co/pricing  
-**Price:** Hobby: 3 monitors and 25 subscribers. Team: $29/month or $290/year. Approved Team trial: 14 days, payment method required. The public page showed $29/month; the annual price was not explicitly visible during the 2 December check.
+**Price:** Hobby: 3 monitors and 25 subscribers. Team: $29/month or $290/year. Approved Team trial: 14 days, payment method required; the public page now displays the trial and $29/month. The approved $290/year option is not yet displayed.
 
 **What it does:** Checks endpoints, records actual availability observations and gives teams a public place to communicate incidents, updates and planned maintenance.
 
@@ -228,7 +228,7 @@ These are marketing recommendations based on product capabilities and price—no
 1. **CrateKeys — high-intent developer niche.** Start with indie desktop-app, plugin and developer-tool makers already wrestling with license keys or activations. Use technical demos and developer communities; show issue → activate → revoke rather than generic “secure your software” copy.
 2. **DispatchLoop — operational pain in local service verticals.** Target small field-service firms (especially security/low-voltage, HVAC, electrical, plumbing and maintenance) with scheduling/checklist/parts examples. Use owner/operator content and relevant trade communities.
 3. **FormForge — broad but crowded category; differentiate on conditional workflow.** Target agencies, SaaS onboarding and operations teams that need branching, routing and an audit trail. Avoid competing as “just another form builder.”
-4. **RelayDesk + StatusPost — sell as complementary, not bundled.** Target small SaaS/API teams: RelayDesk handles customer requests; StatusPost communicates incidents and maintenance. Fix public pricing disclosure and confirm mail capacity before campaigns.
+4. **RelayDesk + StatusPost — sell as complementary, not bundled.** Target small SaaS/API teams: RelayDesk handles customer requests; StatusPost communicates incidents and maintenance. Add the approved annual price to both public pricing pages and confirm mail capacity before campaigns.
 5. **Ledgerloop — narrow AR workflow.** Target owner-operated service businesses with recurring invoices and overdue follow-ups. Lead with visibility and consistent reminders, not accounting replacement.
 6. **Client Console — project delivery and client trust.** Target boutique agencies and B2B service providers with multi-step approvals, scope changes and milestone work. Demonstrate the approval/change-request trail.
 
@@ -252,12 +252,11 @@ Do not call these bundles, shared subscriptions or unified accounts. Each produc
 
 ## 7. Release and marketing readiness gaps
 
-- **Hub:** production deployment `dpl_Cu2FF21HZ1Hp4ftSPhpebYdJBT68` is READY from GitHub `main` commit `773d694`. Post-deploy browser smoke check confirmed all seven cards link to the correct branded homepage, app and pricing destinations; all seven homepages return real pages; robots and sitemap load. The browser reported a canonical tag pointing to `https://www.planet-x.co/apps`, while current Astro source declares `https://saas.planet-x.co/`. Treat this as a source/live discrepancy and re-check raw HTML before claiming canonical SEO is clean.
-- **FormForge and CrateKeys:** their branded homepages and pricing routes work, but their deployed canonical/Open Graph/robots/sitemap outputs still need correction from their independent full source builds. A tested portable postbuild patch is in `ops/seo/`; it has not yet been installed into those two live application builds.
-- **RelayDesk:** approved pricing/free/trial terms are not visible on its public pricing page. Correct the page before a paid acquisition push.
-- **StatusPost:** approved annual Team price was not visible in the live pricing-page audit. Ensure monthly/annual terms and trial details are explicit.
-- **GitHub parity:** only the public directory source is in `xfactor21/Saas-hub`. The seven app Vercel projects have no GitHub remote configured in their Vercel project records. Keep app code out of this public repository; create/connect private app source repositories before describing the whole portfolio as GitHub-synced.
-- **Google Search Console:** GSC Wizard is subscription-gated. Sitemaps are publicly reachable, but Search Console submission, Google-selected canonical and indexing coverage are not verified.
+- **Hub:** production deployment `dpl_8omsGF3WpAgQphozJoPCJqLj2Bnr` is READY from GitHub `main` commit `7d2ee24`. Live metadata verification confirms canonical, Open Graph and Twitter URLs point to `https://saas.planet-x.co/`; all seven cards link to branded homepage, app and pricing destinations; all seven homepages and pricing routes are reachable; `robots.txt` and `sitemap.xml` load.
+- **FormForge, CrateKeys, RelayDesk and StatusPost:** live homepage canonical and Open Graph URLs still point to their `*.vercel.app` aliases. FormForge/CrateKeys have a portable postbuild patch in `ops/seo/`; it is not installed in production. RelayDesk/StatusPost need equivalent source-level fixes.
+- **Pricing disclosure:** all four pages show Free, monthly paid pricing and the approved 14-day payment-method-required trial, but the approved annual prices are not displayed. Console, DispatchLoop and Ledgerloop show both billing intervals.
+- **GitHub parity:** only the public directory source is in `xfactor21/Saas-hub`. The seven app Vercel projects have no GitHub remote configured in their Vercel project records. Keep app code out of this public repository; private source repositories must be created/connected before describing the portfolio as GitHub-synced.
+- **Google Search Console:** GSC Wizard remains subscription-gated. Public sitemaps load, but Search Console submission, Google-selected canonical and indexing coverage are not verified.
 
 ## 8. Source-of-truth references
 
