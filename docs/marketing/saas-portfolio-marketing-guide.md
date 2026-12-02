@@ -257,8 +257,6 @@ Do not call these bundles, shared subscriptions or unified accounts. Each produc
 - **Pricing disclosure:** all four pages show Free, monthly paid pricing and the approved 14-day payment-method-required trial, but the approved annual prices are not displayed. Console, DispatchLoop and Ledgerloop show both billing intervals.
 - **GitHub parity:** only the public directory source is in `xfactor21/Saas-hub`. The seven app Vercel projects have no GitHub remote configured in their Vercel project records. Keep app code out of this public repository; private source repositories must be created/connected before describing the portfolio as GitHub-synced.
 - **Google Search Console:** GSC Wizard remains subscription-gated. Public sitemaps load, but Search Console submission, Google-selected canonical and indexing coverage are not verified.
-- **GitHub parity:** only the public directory source is in `xfactor21/Saas-hub`. The seven app Vercel projects have no GitHub remote configured in their Vercel project records. Keep app code out of this public repository; create/connect private app source repositories before describing the whole portfolio as GitHub-synced.
-- **Google Search Console:** GSC Wizard is subscription-gated. Sitemaps are publicly reachable, but Search Console submission, Google-selected canonical and indexing coverage are not verified.
 
 ## 8. Source-of-truth references
 
