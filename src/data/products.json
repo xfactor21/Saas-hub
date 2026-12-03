@@ -102,7 +102,8 @@
     "monthly": 24,
     "annual": 240,
     "free": "Free: 1 product, 50 licenses",
-    "trial": "14-day Studio trial; payment method required"
+    "trial": "14-day Studio trial; payment method required",
+    "migration": "/cratekeys/migrating-from-lemon-squeezy"
   },
   {
     "id": "relaydesk",
