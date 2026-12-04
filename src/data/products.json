@@ -87,7 +87,9 @@
     "free": "Free: 3 forms, 100 accepted responses/month",
     "trial": "14-day Pro trial; payment method required",
     "migration": "/formforge/migrating-from-typeform",
-    "migrationLabel": "Switching from Typeform? →"
+    "migrationLabel": "Switching from Typeform? →",
+    "compare": "/formforge/typeform-alternative",
+    "compareLabel": "FormForge vs Typeform →"
   },
   {
     "id": "cratekeys",
@@ -111,7 +113,9 @@
     "free": "Free: 1 product, 50 licenses",
     "trial": "14-day Studio trial; payment method required",
     "migration": "/cratekeys/migrating-from-lemon-squeezy",
-    "migrationLabel": "Migrating from Lemon Squeezy? →"
+    "migrationLabel": "Migrating from Lemon Squeezy? →",
+    "compare": "/cratekeys/keygen-alternative",
+    "compareLabel": "CrateKeys vs Keygen →"
   },
   {
     "id": "relaydesk",
@@ -135,7 +139,9 @@
     "free": "Free: 2 agents, 100 tickets/month",
     "trial": "14-day Team trial; payment method required",
     "migration": "/relaydesk/migrating-from-freshdesk",
-    "migrationLabel": "Switching from Freshdesk? →"
+    "migrationLabel": "Switching from Freshdesk? →",
+    "compare": "/relaydesk/zendesk-alternative",
+    "compareLabel": "RelayDesk vs Zendesk →"
   },
   {
     "id": "statuspost",
