@@ -85,7 +85,9 @@
     "monthly": 19,
     "annual": 190,
     "free": "Free: 3 forms, 100 accepted responses/month",
-    "trial": "14-day Pro trial; payment method required"
+    "trial": "14-day Pro trial; payment method required",
+    "migration": "/formforge/migrating-from-typeform",
+    "migrationLabel": "Switching from Typeform? →"
   },
   {
     "id": "cratekeys",
@@ -108,7 +110,8 @@
     "annual": 240,
     "free": "Free: 1 product, 50 licenses",
     "trial": "14-day Studio trial; payment method required",
-    "migration": "/cratekeys/migrating-from-lemon-squeezy"
+    "migration": "/cratekeys/migrating-from-lemon-squeezy",
+    "migrationLabel": "Migrating from Lemon Squeezy? →"
   },
   {
     "id": "relaydesk",
