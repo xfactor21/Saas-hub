@@ -133,7 +133,9 @@
     "monthly": 29,
     "annual": 290,
     "free": "Free: 2 agents, 100 tickets/month",
-    "trial": "14-day Team trial; payment method required"
+    "trial": "14-day Team trial; payment method required",
+    "migration": "/relaydesk/migrating-from-freshdesk",
+    "migrationLabel": "Switching from Freshdesk? →"
   },
   {
     "id": "statuspost",
