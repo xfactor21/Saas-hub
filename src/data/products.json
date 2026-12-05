@@ -41,7 +41,11 @@
     "monthly": 39,
     "annual": 390,
     "free": "",
-    "trial": ""
+    "trial": "30-day money-back guarantee",
+    "migration": "/dispatchloop/jobber-alternative",
+    "migrationLabel": "DispatchLoop vs Jobber →",
+    "compare": "/dispatchloop/servicetitan-alternative",
+    "compareLabel": "DispatchLoop vs ServiceTitan →"
   },
   {
     "id": "ledgerloop",
@@ -162,7 +166,7 @@
     "pricing": "https://statuspost.planet-x.co/pricing",
     "monthly": 29,
     "annual": 290,
-    "free": "Hobby: 3 monitors, 25 subscribers",
+    "free": "Hobby: 10 monitors, 100 subscribers",
     "trial": "14-day Team trial; payment method required"
   }
 ]
