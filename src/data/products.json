@@ -13,6 +13,10 @@
       "Change requests and updates",
       "Milestone and progress tracking"
     ],
+    "cardFeatures": [
+      "Proposals and project approvals",
+      "Milestone and progress tracking"
+    ],
     "home": "https://console.planet-x.co",
     "app": "https://console.planet-x.co/app",
     "pricing": "https://console.planet-x.co/pricing",
@@ -34,6 +38,10 @@
       "Technician scheduling",
       "Field job checklists",
       "Parts and job tracking"
+    ],
+    "cardFeatures": [
+      "Technician scheduling",
+      "Field job checklists"
     ],
     "home": "https://dispatchloop.planet-x.co",
     "app": "https://dispatchloop.planet-x.co/app",
@@ -61,6 +69,10 @@
       "Payment reminder workflows",
       "Externally recorded payments"
     ],
+    "cardFeatures": [
+      "Invoice and customer records",
+      "Payment reminder workflows"
+    ],
     "home": "https://ledgerloop.planet-x.co",
     "app": "https://ledgerloop.planet-x.co/app",
     "pricing": "https://ledgerloop.planet-x.co/pricing",
@@ -81,6 +93,10 @@
     "features": [
       "Conditional questions",
       "Response collection",
+      "Rule-based routing"
+    ],
+    "cardFeatures": [
+      "Conditional questions",
       "Rule-based routing"
     ],
     "home": "https://formforge.planet-x.co",
@@ -109,6 +125,10 @@
       "Activation seats and expiry",
       "Developer integration"
     ],
+    "cardFeatures": [
+      "License and product management",
+      "Activation seats and expiry"
+    ],
     "home": "https://cratekeys.planet-x.co",
     "app": "https://cratekeys.planet-x.co/#/app",
     "pricing": "https://cratekeys.planet-x.co/pricing",
@@ -135,6 +155,10 @@
       "Response and resolution SLA targets",
       "Customer portal and internal notes"
     ],
+    "cardFeatures": [
+      "Ticket queue, assignment and priorities",
+      "Response and resolution SLA targets"
+    ],
     "home": "https://relaydesk.planet-x.co",
     "app": "https://relaydesk.planet-x.co/#/app",
     "pricing": "https://relaydesk.planet-x.co/pricing",
@@ -160,6 +184,10 @@
       "Recorded endpoint checks and uptime",
       "Public incident updates and subscribers",
       "Scheduled maintenance windows"
+    ],
+    "cardFeatures": [
+      "Recorded endpoint checks and uptime",
+      "Public incident updates and subscribers"
     ],
     "home": "https://statuspost.planet-x.co",
     "app": "https://statuspost.planet-x.co/#/app",
