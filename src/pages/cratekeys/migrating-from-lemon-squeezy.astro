@@ -22,8 +22,8 @@ const graph=[org,{'@type':'WebPage','@id':url+'#page',name:title,url,description
 <head>
 <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#0a0714"/>
 <title>{title}</title><meta name="description" content={description}/><meta name="robots" content="index,follow,max-image-preview:large"/><link rel="canonical" href={url}/>
-<meta property="og:type" content="article"/><meta property="og:site_name" content="planet.X"/><meta property="og:locale" content="en_US"/><meta property="og:title" content={title}/><meta property="og:description" content={description}/><meta property="og:url" content={url}/><meta property="og:image" content={origin+'banners/CrateKeys_banner_lemon-squeezy-migration_16x9.webp'}/><meta property="og:image:alt" content="Migrating off Lemon Squeezy? Lemon Squeezy stops processing payments March 31, 2027 — its successor has no licence keys. Keep your licence keys working with CrateKeys."/>
-<meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content={title}/><meta name="twitter:description" content={description}/><meta name="twitter:image" content={origin+'banners/CrateKeys_banner_lemon-squeezy-migration_16x9.webp'}/><link rel="icon" href="/favicon.svg" type="image/svg+xml"/><script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@graph':graph})}/>
+<meta property="og:type" content="article"/><meta property="og:site_name" content="planet.X"/><meta property="og:locale" content="en_US"/><meta property="og:title" content={title}/><meta property="og:description" content={description}/><meta property="og:url" content={url}/><meta property="og:image" content={origin+ck.hero.slice(1)}/><meta property="og:image:alt" content="CrateKeys — software licence keys without lock-in."/>
+<meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content={title}/><meta name="twitter:description" content={description}/><meta name="twitter:image" content={origin+ck.hero.slice(1)}/><link rel="icon" href="/favicon.svg" type="image/svg+xml"/><script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@graph':graph})}/>
 </head>
 <body>
 <a class="skip" href="#headline">Skip to article</a>
@@ -33,7 +33,7 @@ const graph=[org,{'@type':'WebPage','@id':url+'#page',name:title,url,description
 <p class="eyebrow"><span class="live-dot"></span> CRATEKEYS / LICENCE MIGRATION</p>
 <h1 id="headline">Migrating off Lemon Squeezy?<br/><span>Keep your licence keys working.</span></h1>
 <p class="intro">Lemon Squeezy is shutting down. If you sell software through it, your renewals stop on March 31, 2027 — and the successor it points you to has no licence keys at all. This page explains what is happening, how long a move takes, and how CrateKeys carries your existing keys across without making your customers re-activate.</p>
-<figure class="hero-img"><img src="/banners/CrateKeys_banner_lemon-squeezy-migration_16x9.webp" alt="Migrating off Lemon Squeezy? Lemon Squeezy stops processing payments March 31, 2027 — its successor has no licence keys. Keep your licence keys working: import existing keys, no customer re-activation." width="2048" height="1152" fetchpriority="high"/></figure>
+<figure class="hero-img"><img src={ck.hero} alt="CrateKeys — software licence keys without lock-in." width="2048" height="1152" fetchpriority="high"/></figure>
 <p class="updated">Dates and prices checked December 2, 2026. CrateKeys prices are taken from the Planet X directory.</p>
 <h2>What is happening</h2>
 <p>Lemon Squeezy stopped accepting new sign-ups on November 16, 2026, and it will stop processing all transactions — including renewals — on <strong>March 31, 2027</strong>. There are no extensions. If your product renews through Lemon Squeezy, those renewals stop on that date.</p>
@@ -91,7 +91,7 @@ const graph=[org,{'@type':'WebPage','@id':url+'#page',name:title,url,description
 .article a{color:#80eaf1;text-decoration:underline;text-underline-offset:3px}
 .article ul{padding-left:20px}
 .article li{margin:6px 0}
-.article .hero-img{margin:26px 0 8px}.article .hero-img img{display:block;width:100%;height:auto;border-radius:13px;border:1px solid #3b2b4e}
+.article .hero-img{margin:26px 0 8px}.article .hero-img img{display:block;width:100%;aspect-ratio:10/3;object-fit:cover;border-radius:13px;border:1px solid #3b2b4e}
 .article .updated{font-size:12px;color:#8d819e}
 .article .callout{border:1px solid #a56cbe66;background:#1b132a;border-radius:13px;padding:22px 24px;margin:28px 0}
 .article .callout p{margin:0}.article .callout p+p{margin-top:10px}.article .callout ul{margin:12px 0}

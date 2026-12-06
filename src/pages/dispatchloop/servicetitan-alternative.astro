@@ -20,8 +20,8 @@ const graph=[org,{'@type':'WebPage','@id':url+'#page',name:title,url,description
 <head>
 <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#0a0714"/>
 <title>{title}</title><meta name="description" content={description}/><meta name="robots" content="index,follow,max-image-preview:large"/><link rel="canonical" href={url}/>
-<meta property="og:type" content="article"/><meta property="og:site_name" content="planet.X"/><meta property="og:locale" content="en_US"/><meta property="og:title" content={title}/><meta property="og:description" content={description}/><meta property="og:url" content={url}/><meta property="og:image" content={origin+'icons/dispatchloop.webp'}/><meta property="og:image:alt" content="DispatchLoop product icon."/>
-<meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content={title}/><meta name="twitter:description" content={description}/><meta name="twitter:image" content={origin+'icons/dispatchloop.webp'}/><link rel="icon" href="/favicon.svg" type="image/svg+xml"/><script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@graph':graph})}/>
+<meta property="og:type" content="article"/><meta property="og:site_name" content="planet.X"/><meta property="og:locale" content="en_US"/><meta property="og:title" content={title}/><meta property="og:description" content={description}/><meta property="og:url" content={url}/><meta property="og:image" content={origin+dl.hero.slice(1)}/><meta property="og:image:alt" content="DispatchLoop — field jobs, technician schedules and job progress."/>
+<meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content={title}/><meta name="twitter:description" content={description}/><meta name="twitter:image" content={origin+dl.hero.slice(1)}/><link rel="icon" href="/favicon.svg" type="image/svg+xml"/><script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@graph':graph})}/>
 </head>
 <body>
 <a class="skip" href="#headline">Skip to article</a>
@@ -31,7 +31,7 @@ const graph=[org,{'@type':'WebPage','@id':url+'#page',name:title,url,description
 <p class="eyebrow"><span class="live-dot"></span> DISPATCHLOOP / COMPARE</p>
 <h1 id="headline">DispatchLoop vs ServiceTitan<span> — dispatch for $39 flat, not $245+ per tech.</span></h1>
 <p class="intro">ServiceTitan is the standard for big home-service operations — and it prices like it. It publishes no prices at all: you take a demo, get a custom quote, and pay per technician, with a reported $5,000+ implementation fee on top. DispatchLoop is the cheaper alternative for small shops: one flat $39/mo for the whole team, scheduling plus checklists plus closeout, and a 30-day money-back guarantee instead of a sales call. This page compares the two on price, scope, and what each one does that the other doesn't — with the numbers checked, not guessed.</p>
-<figure class="hero-img"><img src="/icons/dispatchloop.webp" alt="DispatchLoop product icon." width="1600" height="1600" fetchpriority="high" style="max-width:340px;margin:0 auto"/></figure>
+<figure class="hero-img"><img src={dl.hero} alt="DispatchLoop — field jobs, technician schedules and job progress." width="2048" height="1152" fetchpriority="high"/></figure>
 <p class="updated">ServiceTitan prices checked December 4, 2026 — ServiceTitan publishes no prices; the figures below are reported ranges from independent 2026 reviews. DispatchLoop prices checked December 4, 2026.</p>
 <table>
 <thead><tr><th scope="col"></th><th scope="col">DISPATCHLOOP</th><th scope="col">SERVICETITAN</th></tr></thead>
@@ -90,7 +90,7 @@ const graph=[org,{'@type':'WebPage','@id':url+'#page',name:title,url,description
 .article a{color:#80eaf1;text-decoration:underline;text-underline-offset:3px}
 .article ul{padding-left:20px}
 .article li{margin:6px 0}
-.article .hero-img{margin:26px 0 8px}.article .hero-img img{display:block;width:100%;height:auto;border-radius:13px;border:1px solid #3b2b4e}
+.article .hero-img{margin:26px 0 8px}.article .hero-img img{display:block;width:100%;aspect-ratio:10/3;object-fit:cover;border-radius:13px;border:1px solid #3b2b4e}
 .article .updated{font-size:12px;color:#8d819e}
 .article .callout{border:1px solid #a56cbe66;background:#1b132a;border-radius:13px;padding:22px 24px;margin:28px 0}
 .article .callout p{margin:0}.article .callout p+p{margin-top:10px}.article .callout ul{margin:12px 0}

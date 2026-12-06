@@ -21,8 +21,8 @@ const graph=[org,{'@type':'WebPage','@id':url+'#page',name:title,url,description
 <head>
 <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#0a0714"/>
 <title>{title}</title><meta name="description" content={description}/><meta name="robots" content="index,follow,max-image-preview:large"/><link rel="canonical" href={url}/>
-<meta property="og:type" content="article"/><meta property="og:site_name" content="planet.X"/><meta property="og:locale" content="en_US"/><meta property="og:title" content={title}/><meta property="og:description" content={description}/><meta property="og:url" content={url}/><meta property="og:image" content={origin+'og.svg'}/><meta property="og:image:alt" content="planet.X apps directory with seven software products"/>
-<meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content={title}/><meta name="twitter:description" content={description}/><meta name="twitter:image" content={origin+'og.svg'}/><link rel="icon" href="/favicon.svg" type="image/svg+xml"/><script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@graph':graph})}/>
+<meta property="og:type" content="article"/><meta property="og:site_name" content="planet.X"/><meta property="og:locale" content="en_US"/><meta property="og:title" content={title}/><meta property="og:description" content={description}/><meta property="og:url" content={url}/><meta property="og:image" content={origin+ck.hero.slice(1)}/><meta property="og:image:alt" content="CrateKeys — software licence keys without lock-in."/>
+<meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content={title}/><meta name="twitter:description" content={description}/><meta name="twitter:image" content={origin+ck.hero.slice(1)}/><link rel="icon" href="/favicon.svg" type="image/svg+xml"/><script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@graph':graph})}/>
 </head>
 <body>
 <a class="skip" href="#headline">Skip to article</a>
@@ -32,6 +32,7 @@ const graph=[org,{'@type':'WebPage','@id':url+'#page',name:title,url,description
 <p class="eyebrow"><span class="live-dot"></span> CRATEKEYS / COMPARE</p>
 <h1 id="headline">CrateKeys vs Keygen<span> — the licence-key alternative that starts at $24/mo.</span></h1>
 <p class="intro">Keygen is the most complete dedicated licensing API. CrateKeys is the cheaper, simpler alternative for indie sellers who want licence keys without a $99/mo starting price. This page compares the two on entry price, free tier, what you get, and self-hosting — with the numbers checked, not guessed.</p>
+<figure class="hero-img"><img src={ck.hero} alt="CrateKeys — software licence keys without lock-in." width="2048" height="1152" fetchpriority="high"/></figure>
 <p class="updated">Keygen prices checked November 24, 2026 from Keygen's own pricing page and public plans API; tier structure re-confirmed on keygen.sh/pricing December 2, 2026. CrateKeys prices checked December 2, 2026.</p>
 <table>
 <thead><tr><th scope="col"></th><th scope="col">CRATEKEYS</th><th scope="col">KEYGEN</th></tr></thead>
@@ -82,6 +83,7 @@ const graph=[org,{'@type':'WebPage','@id':url+'#page',name:title,url,description
 .article a{color:#80eaf1;text-decoration:underline;text-underline-offset:3px}
 .article ul{padding-left:20px}
 .article li{margin:6px 0}
+.article .hero-img{margin:26px 0 8px}.article .hero-img img{display:block;width:100%;aspect-ratio:10/3;object-fit:cover;border-radius:13px;border:1px solid #3b2b4e}
 .article .updated{font-size:12px;color:#8d819e}
 .article .callout{border:1px solid #a56cbe66;background:#1b132a;border-radius:13px;padding:22px 24px;margin:28px 0}
 .article .callout p{margin:0}.article .callout p+p{margin-top:10px}.article .callout ul{margin:12px 0}

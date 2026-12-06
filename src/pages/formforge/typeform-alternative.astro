@@ -22,8 +22,8 @@ const graph=[org,{'@type':'WebPage','@id':url+'#page',name:title,url,description
 <head>
 <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#0a0714"/>
 <title>{title}</title><meta name="description" content={description}/><meta name="robots" content="index,follow,max-image-preview:large"/><link rel="canonical" href={url}/>
-<meta property="og:type" content="article"/><meta property="og:site_name" content="planet.X"/><meta property="og:locale" content="en_US"/><meta property="og:title" content={title}/><meta property="og:description" content={description}/><meta property="og:url" content={url}/><meta property="og:image" content={origin+'banners/formforge-google-forms-routing.jpg'}/><meta property="og:image:alt" content="FormForge: Google Forms can't do conditional routing — smart forms with explainable routing."/>
-<meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content={title}/><meta name="twitter:description" content={description}/><meta name="twitter:image" content={origin+'banners/formforge-google-forms-routing.jpg'}/><link rel="icon" href="/favicon.svg" type="image/svg+xml"/><script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@graph':graph})}/>
+<meta property="og:type" content="article"/><meta property="og:site_name" content="planet.X"/><meta property="og:locale" content="en_US"/><meta property="og:title" content={title}/><meta property="og:description" content={description}/><meta property="og:url" content={url}/><meta property="og:image" content={origin+ff.hero.slice(1)}/><meta property="og:image:alt" content="FormForge — smart forms with conditional routing."/>
+<meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content={title}/><meta name="twitter:description" content={description}/><meta name="twitter:image" content={origin+ff.hero.slice(1)}/><link rel="icon" href="/favicon.svg" type="image/svg+xml"/><script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@graph':graph})}/>
 </head>
 <body>
 <a class="skip" href="#headline">Skip to article</a>
@@ -33,7 +33,7 @@ const graph=[org,{'@type':'WebPage','@id':url+'#page',name:title,url,description
 <p class="eyebrow"><span class="live-dot"></span> FORMFORGE / COMPARE</p>
 <h1 id="headline">FormForge vs Typeform<span> — the conditional-forms alternative that starts at $19/mo.</span></h1>
 <p class="intro">Typeform is the polished standard for conversational forms — and its entry paid plan is $39/mo for 100 responses a month. FormForge is the cheaper alternative for intake and qualification flows: the same 100-response entry allowance, about half the price, and every response saved with the reason it was routed. This page compares the two on price, free tier, logic, and what each one does that the other doesn't — with the numbers checked, not guessed.</p>
-<figure class="hero-img"><img src="/banners/formforge-google-forms-routing.jpg" alt="FormForge: Google Forms can't do conditional routing — smart forms with explainable routing." width="2048" height="1152" fetchpriority="high"/></figure>
+<figure class="hero-img"><img src={ff.hero} alt="FormForge — smart forms with conditional routing." width="2048" height="1152" fetchpriority="high"/></figure>
 <p class="updated">Typeform prices checked December 3, 2026 from typeform.com/pricing. FormForge prices checked December 3, 2026.</p>
 <table>
 <thead><tr><th scope="col"></th><th scope="col">FORMFORGE</th><th scope="col">TYPEFORM</th></tr></thead>
@@ -87,7 +87,7 @@ const graph=[org,{'@type':'WebPage','@id':url+'#page',name:title,url,description
 .article a{color:#80eaf1;text-decoration:underline;text-underline-offset:3px}
 .article ul{padding-left:20px}
 .article li{margin:6px 0}
-.article .hero-img{margin:26px 0 8px}.article .hero-img img{display:block;width:100%;height:auto;border-radius:13px;border:1px solid #3b2b4e}
+.article .hero-img{margin:26px 0 8px}.article .hero-img img{display:block;width:100%;aspect-ratio:10/3;object-fit:cover;border-radius:13px;border:1px solid #3b2b4e}
 .article .updated{font-size:12px;color:#8d819e}
 .article .callout{border:1px solid #a56cbe66;background:#1b132a;border-radius:13px;padding:22px 24px;margin:28px 0}
 .article .callout p{margin:0}.article .callout p+p{margin-top:10px}.article .callout ul{margin:12px 0}
