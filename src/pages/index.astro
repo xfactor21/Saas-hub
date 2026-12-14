@@ -3,11 +3,11 @@ import products from '../data/products.json';
 const guides=products.filter(p=>p.compare||p.migration).flatMap(p=>[[p.compare,p.compareLabel],[p.migration,p.migrationLabel]].filter(([u])=>u));
 const origin='https://saas.planet-x.co/';
 const title='planet.X Apps | Seven practical SaaS tools in one directory';
-const ogImage='https://www.planet-x.co/share-card?title=Seven+focused+tools.&subtitle=One+place+to+find+them+%E2%80%94+delivery%2C+dispatch%2C+invoices%2C+forms%2C+licensing%2C+support+and+status.&eyebrow=planet.X+Apps&v=18.64';
+const ogImage='https://saas.planet-x.co/og.png';
 const description='Explore seven planet.X apps for client delivery, field operations, invoice follow-up, smart forms, software licensing, customer support and status monitoring.';
 const faq=[
 ['Can I log into all seven apps here?','No. Every app maintains its own account, workspace and billing. Open an app to sign in on its own website.'],
-['Which tools offer free plans?','FormForge, CrateKeys, RelayDesk and StatusPost advertise free entry plans. FormForge: 3 forms and 100 accepted responses a month. CrateKeys: 1 product and 50 licences. RelayDesk: 2 agents and 100 tickets a month. StatusPost Hobby: 10 monitors and 100 subscribers. Check each product pricing page for current limits and trial conditions.'],
+['Which tools offer free plans?','FormForge, CrateKeys, RelayDesk and StatusPost advertise free entry plans. FormForge: 3 forms and 100 accepted responses a month. CrateKeys: 1 product and 50 licences. RelayDesk: 2 agents and 100 tickets a month. StatusPost Hobby: 3 monitors and 25 subscribers. Check each product pricing page for current limits and trial conditions.'],
 ['What does each tool cost?','Client Console $19/mo, Ledgerloop $19/mo, FormForge $19/mo, CrateKeys $24/mo, RelayDesk $29/mo, StatusPost $29/mo and DispatchLoop $39/mo. Annual billing is two months free on every paid plan — $190/yr instead of $228 for a $19/mo tool. All prices USD.'],
 ['Which tools have a free trial?','FormForge, CrateKeys, RelayDesk and StatusPost offer a 14-day trial of their paid tier, and a payment method is required. DispatchLoop has no trial; instead every plan comes with a 30-day money-back guarantee. Client Console and Ledgerloop list no trial — check their pricing pages.'],
 ['Do the free tiers need a credit card?','The paid trials require a payment method — that is stated on each product pricing page. The free tiers are listed as free; check the product pricing page for the exact sign-up terms.'],
