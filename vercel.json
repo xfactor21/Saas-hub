@@ -1,10 +1,10 @@
 {
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [{ "type": "host", "value": "saas.planet-x.co" }],
-      "destination": "https://software.planet-x.co/:path*",
-      "permanent": true
+      "destination": "https://software.planet-x.co/$1",
+      "statusCode": 301
     }
   ]
 }
