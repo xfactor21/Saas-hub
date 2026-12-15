@@ -2,7 +2,7 @@
 import products from '../../data/products.json';
 const guides=products.filter(p=>p.compare||p.migration).flatMap(p=>[[p.compare,p.compareLabel],[p.migration,p.migrationLabel]].filter(([u])=>u));
 const rd=products.find(p=>p.id==='relaydesk');
-const origin='https://saas.planet-x.co/';
+const origin='https://software.planet-x.co/';
 const url=origin+'relaydesk/zendesk-alternative';
 const title='RelayDesk vs Zendesk: a shared inbox for $29/mo flat, not per seat';
 const description='Zendesk Support Team is $19 per agent per month — a 5-agent team pays $95/mo before add-ons. RelayDesk Team is $29/mo flat for the whole team, with a free tier of 2 agents and 100 tickets. Compare price, SLA, and what each one does that the other doesn\'t.';

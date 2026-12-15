@@ -2,7 +2,7 @@
 import products from '../../data/products.json';
 const guides=products.filter(p=>p.compare||p.migration).flatMap(p=>[[p.compare,p.compareLabel],[p.migration,p.migrationLabel]].filter(([u])=>u));
 const ck=products.find(p=>p.id==='cratekeys');
-const origin='https://saas.planet-x.co/';
+const origin='https://software.planet-x.co/';
 const url=origin+'cratekeys/keygen-alternative';
 const title='CrateKeys vs Keygen: a licence-key alternative from $24/mo';
 const description='Keygen is the most complete dedicated licensing API — and its entry paid tier is $99/mo. CrateKeys is the cheaper alternative for indie sellers: compare entry price, free tier, what you get, and self-hosting.';

@@ -2,7 +2,7 @@
 import products from '../../data/products.json';
 const dl=products.find(p=>p.id==='dispatchloop');
 const guides=products.filter(p=>p.compare||p.migration).flatMap(p=>[[p.compare,p.compareLabel],[p.migration,p.migrationLabel]].filter(([u])=>u));
-const origin='https://saas.planet-x.co/';
+const origin='https://software.planet-x.co/';
 const url=origin+'dispatchloop/servicetitan-alternative';
 const title="DispatchLoop vs ServiceTitan: dispatch for $39/mo flat, not $245+ per tech";
 const description="ServiceTitan publishes no prices — independent 2026 reports put it at roughly $245–500 per technician per month, about $735–1,500/mo for a 3-tech shop before a $5,000+ implementation fee. DispatchLoop is $39/mo flat for the whole shop, with a 30-day money-back guarantee. Compare price, scope, and what each one does that the other doesn't.";

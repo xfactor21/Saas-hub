@@ -2,7 +2,7 @@
 import products from '../../data/products.json';
 const guides=products.filter(p=>p.compare||p.migration).flatMap(p=>[[p.compare,p.compareLabel],[p.migration,p.migrationLabel]].filter(([u])=>u));
 const ff=products.find(p=>p.id==='formforge');
-const origin='https://saas.planet-x.co/';
+const origin='https://software.planet-x.co/';
 const url=origin+'formforge/migrating-from-typeform';
 const title='Switching from Typeform to FormForge? Rebuild your forms with routing you can explain | FormForge';
 const description='FormForge has no automatic Typeform importer, so switching means rebuilding each form by hand. Here is what maps across, what to rebuild, and how FormForge\'s explainable routing replaces Typeform logic jumps.';

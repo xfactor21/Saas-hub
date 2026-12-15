@@ -2,7 +2,7 @@
 import products from '../../data/products.json';
 const guides=products.filter(p=>p.compare||p.migration).flatMap(p=>[[p.compare,p.compareLabel],[p.migration,p.migrationLabel]].filter(([u])=>u));
 const ck=products.find(p=>p.id==='cratekeys');
-const origin='https://saas.planet-x.co/';
+const origin='https://software.planet-x.co/';
 const url=origin+'cratekeys/migrating-from-lemon-squeezy';
 const title='Migrating off Lemon Squeezy? Keep your licence keys working | CrateKeys';
 const description='Lemon Squeezy stops processing all transactions on Mar 31, 2027. Its successor has no licence keys. Here is the timeline, the migration window, and how CrateKeys keeps your existing keys working.';

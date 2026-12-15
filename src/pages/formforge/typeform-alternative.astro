@@ -2,7 +2,7 @@
 import products from '../../data/products.json';
 const guides=products.filter(p=>p.compare||p.migration).flatMap(p=>[[p.compare,p.compareLabel],[p.migration,p.migrationLabel]].filter(([u])=>u));
 const ff=products.find(p=>p.id==='formforge');
-const origin='https://saas.planet-x.co/';
+const origin='https://software.planet-x.co/';
 const url=origin+'formforge/typeform-alternative';
 const title='FormForge vs Typeform: conditional forms from $19/mo';
 const description='Typeform Basic is $39/mo for 100 responses a month, and its free plan stops at 10. FormForge Pro is $19/mo with a free tier of 3 forms and 100 responses — and every response carries the reason it was routed. Compare price, limits, and logic.';

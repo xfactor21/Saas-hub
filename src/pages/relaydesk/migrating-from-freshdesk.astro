@@ -2,7 +2,7 @@
 import products from '../../data/products.json';
 const guides=products.filter(p=>p.compare||p.migration).flatMap(p=>[[p.compare,p.compareLabel],[p.migration,p.migrationLabel]].filter(([u])=>u));
 const rd=products.find(p=>p.id==='relaydesk');
-const origin='https://saas.planet-x.co/';
+const origin='https://software.planet-x.co/';
 const url=origin+'relaydesk/migrating-from-freshdesk';
 const title='Switching from Freshdesk to RelayDesk? Rebuild your queue — and keep the SLA clocks. | RelayDesk';
 const description='RelayDesk has no automatic Freshdesk importer, so switching means rebuilding each queue by hand. Here is what maps across, what to rebuild, and how RelayDesk\'s SLA targets replace Freshdesk SLA policies.';
