@@ -1,2 +1,2 @@
 import { defineConfig } from 'astro/config';
-export default defineConfig({ site: 'https://saas.planet-x.co/', output: 'static' });
+export default defineConfig({ site: 'https://software.planet-x.co/', output: 'static' });
