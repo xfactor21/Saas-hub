@@ -1,6 +1,6 @@
 # FormForge / CrateKeys canonical-domain repair
 
-**Scope:** This is a tested portable patch for each *independent* application, not application source code. It is deliberately stored in the SaaS Hub operations folder and is not imported into the Hub's Astro build.
+**Scope:** This is a tested portable patch for each *independent* application, not application source code. It is deliberately stored in the Business Software hub operations folder and is not imported into the Hub's Astro build.
 
 Both apps have working branded domains, but the current production homepage canonical and Open Graph URLs still use their `planetx-*.vercel.app` aliases. The patch normalizes generated HTML, XML and text files to the branded domain and validates canonical, `og:url`, JSON-LD, robots and sitemap output.
 
