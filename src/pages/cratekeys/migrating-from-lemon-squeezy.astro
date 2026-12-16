@@ -14,7 +14,7 @@ const faq=[
 ['What does the CrateKeys free tier include?','1 product and 50 licences, free — enough to issue and manage keys for a single product.'],
 ['Does CrateKeys have a trial?','Yes — a 14-day Studio trial. A payment method is required. Studio is $24/mo or $240/yr.'],
 ];
-const org={'@type':'Organization','@id':'https://www.planet-x.co/#organization',name:'planet.X',url:'https://www.planet-x.co/'};
+const org={'@type':'Organization','@id':'https://planet-x.co/#organization',name:'planet.X',url:'https://planet-x.co/'};
 const graph=[org,{'@type':'WebPage','@id':url+'#page',name:title,url,description,publisher:{'@id':org['@id']}},{'@type':'Article','@id':url+'#article',headline:'Migrating off Lemon Squeezy? Keep your licence keys working.',description,url,datePublished:'2026-12-02',author:{'@id':org['@id']},publisher:{'@id':org['@id']}},{'@type':'FAQPage',mainEntity:faq.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))}];
 ---
 <!doctype html>
@@ -28,7 +28,7 @@ const graph=[org,{'@type':'WebPage','@id':url+'#page',name:title,url,description
 <body>
 <a class="skip" href="#headline">Skip to article</a>
 <div class="ambient ambient-a" aria-hidden="true"></div><div class="ambient ambient-b" aria-hidden="true"></div>
-<header class="masthead"><div class="wrap head-inner"><div class="head-left"><a class="logo" href="/" aria-label="planet.X workflows — back to the Hub homepage"><span class="x" aria-hidden="true">X</span><span>planet<span class="dot">.</span>X <small>/ workflows</small></span></a></div><nav aria-label="SaaS Hub navigation"><a href="/#applications">Apps</a><a href="/#compare">Compare</a><a href="/#guides">Guides</a><a href="/#faq">FAQ</a></nav><a class="header-action" href="https://www.planet-x.co/" target="_blank" rel="noopener noreferrer">Visit the FULL planet.X <span aria-hidden="true">↗</span></a></div></header>
+<header class="masthead"><div class="wrap head-inner"><div class="head-left"><a class="logo" href="/" aria-label="planet.X workflows — back to the Hub homepage"><span class="x" aria-hidden="true">X</span><span>planet<span class="dot">.</span>X <small>/ workflows</small></span></a></div><nav aria-label="Business Software navigation"><a href="/#applications">Software</a><a href="/#compare">Compare</a><a href="/#guides">Guides</a><a href="/#faq">FAQ</a></nav><a class="header-action" href="https://www.planet-x.co/" target="_blank" rel="noopener noreferrer">Visit the FULL planet.X <span aria-hidden="true">↗</span></a></div></header>
 <main class="wrap article">
 <p class="eyebrow"><span class="live-dot"></span> CRATEKEYS / LICENCE MIGRATION</p>
 <h1 id="headline">Migrating off Lemon Squeezy?<br/><span>Keep your licence keys working.</span></h1>

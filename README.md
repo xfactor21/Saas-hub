@@ -1,15 +1,15 @@
-# planet.X SaaS Hub
+# planet.X Business Software Hub
 
-Dedicated source for the public SaaS directory at https://saas.planet-x.co. This repository is **not** the company website (`xfactor21/Planetx`).
+Dedicated source for the public Business Software directory at https://software.planet-x.co (renamed from the SaaS Hub on 2026-12-15; the old `saas.planet-x.co` host 301-redirects here). This repository is **not** the company website (`xfactor21/Planetx`).
 
 Seven products are registered in `src/data/products.json`: Client Console, DispatchLoop, Ledgerloop, FormForge, CrateKeys, RelayDesk and StatusPost. The registry is the directory source of truth for purpose, audience, feature summary, official domains, app links, pricing, free-plan allowances and approved trial terms.
 
-## Production status — 2026-12-02
+## Production status — 2026-12-15
 
-- Vercel project: `planetx-saas-hub` · production domain: `saas.planet-x.co`.
-- Production deployment: `dpl_8omsGF3WpAgQphozJoPCJqLj2Bnr` · READY · built from GitHub `main` commit `7d2ee24aac0a552cd0ba128dd96e111a2a0ad930` (PR #4 merged).
+- Vercel project: `planetx-saas-hub` · production domain: `software.planet-x.co` (`saas.planet-x.co` 301-redirects to it via `vercel.json`).
+- Production deployment: `dpl_8hKwwec716Uprecb1tXrNbeVGgmS` · READY · built from GitHub `main` commit `2f3ec09755ddafbfe22589af2e70ee534b9f788a` (Business Software rename).
 - Read-only browser QA confirmed all seven cards use branded homepage, app and pricing links; all seven branded homepages load; `robots.txt` and `sitemap.xml` load.
-- Post-merge live metadata verification confirms the Hub canonical, Open Graph URL and Twitter URL all resolve to `https://saas.planet-x.co/`; `robots.txt` and `sitemap.xml` are reachable.
+- Post-merge live metadata verification confirms the Hub canonical, Open Graph URL and Twitter URL all resolve to `https://software.planet-x.co/`; `robots.txt` and `sitemap.xml` are reachable.
 - RelayDesk and StatusPost branded domains are assigned and verified: `relaydesk.planet-x.co`, `statuspost.planet-x.co`.
 
 ## Source boundaries

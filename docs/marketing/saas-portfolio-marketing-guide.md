@@ -2,7 +2,7 @@
 
 **As of:** 2 December 2026  
 **Audience:** marketing agents, content agents, sales/research agents, and anyone preparing campaigns or customer-facing copy.  
-**Public directory:** https://saas.planet-x.co/  
+**Public directory:** https://software.planet-x.co/ (Business Software hub; renamed 2026-12-15, old `saas.planet-x.co` 301-redirects here)  
 **Portfolio:** seven independent SaaS products. Each has its own account, workspace, pricing page and billing.
 
 ## 1. Portfolio truth — read before marketing
@@ -252,7 +252,7 @@ Do not call these bundles, shared subscriptions or unified accounts. Each produc
 
 ## 7. Release and marketing readiness gaps
 
-- **Hub:** production deployment `dpl_8omsGF3WpAgQphozJoPCJqLj2Bnr` is READY from GitHub `main` commit `7d2ee24`. Live metadata verification confirms canonical, Open Graph and Twitter URLs point to `https://saas.planet-x.co/`; all seven cards link to branded homepage, app and pricing destinations; all seven homepages and pricing routes are reachable; `robots.txt` and `sitemap.xml` load.
+- **Hub:** production deployment `dpl_8hKwwec716Uprecb1tXrNbeVGgmS` is READY from GitHub `main` commit `2f3ec09` (2026-12-15 Business Software rename). Live metadata verification confirms canonical, Open Graph and Twitter URLs point to `https://software.planet-x.co/`; all seven cards link to branded homepage, app and pricing destinations; all seven homepages and pricing routes are reachable; `robots.txt` and `sitemap.xml` load.
 - **FormForge, CrateKeys, RelayDesk and StatusPost:** live homepage canonical and Open Graph URLs still point to their `*.vercel.app` aliases. FormForge/CrateKeys have a portable postbuild patch in `ops/seo/`; it is not installed in production. RelayDesk/StatusPost need equivalent source-level fixes.
 - **Pricing disclosure:** all four pages show Free, monthly paid pricing and the approved 14-day payment-method-required trial, but the approved annual prices are not displayed. Console, DispatchLoop and Ledgerloop show both billing intervals.
 - **GitHub parity:** only the public directory source is in `xfactor21/Saas-hub`. The seven app Vercel projects have no GitHub remote configured in their Vercel project records. Keep app code out of this public repository; private source repositories must be created/connected before describing the portfolio as GitHub-synced.
@@ -260,8 +260,8 @@ Do not call these bundles, shared subscriptions or unified accounts. Each produc
 
 ## 8. Source-of-truth references
 
-- Public directory and product links: https://saas.planet-x.co/
+- Public directory and product links: https://software.planet-x.co/
 - Directory source and typed product registry: https://github.com/xfactor21/Saas-hub
 - Approved plan/pricing decisions and product build records: the seven individual product pages in the planet.X Notion Products system.
 - Current production deployments/domains: Vercel team `xfactor21s-projects`.
-- Never use the company website repository `xfactor21/Planetx` for this SaaS Hub or these SaaS applications.
+- Never use the company website repository `xfactor21/Planetx` for this Business Software hub or these applications.
