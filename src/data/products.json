@@ -41,19 +41,21 @@
     "features": [
       "Technician scheduling",
       "Field job checklists",
-      "Parts and job tracking"
+      "Parts and job tracking",
+      "Quote approval + hosted Stripe checkout (Launch)"
     ],
     "cardFeatures": [
       "Technician scheduling",
-      "Field job checklists"
+      "Field job checklists",
+      "Quote approval + hosted Stripe checkout (Launch)"
     ],
     "home": "https://dispatchloop.planet-x.co",
     "app": "https://dispatchloop.planet-x.co/app",
     "pricing": "https://dispatchloop.planet-x.co/pricing",
     "monthly": 39,
     "annual": 390,
-    "free": "",
-    "trial": "30-day money-back guarantee",
+    "free": "Free Starter: 2 technicians, 400 jobs/month, no card required",
+    "trial": "Launch: 30-day money-back guarantee",
     "migration": "/dispatchloop/jobber-alternative",
     "migrationLabel": "DispatchLoop vs Jobber →",
     "compare": "/dispatchloop/servicetitan-alternative",
@@ -145,7 +147,7 @@
     "monthly": 24,
     "annual": 240,
     "free": "Free: 1 product, 50 licenses",
-    "trial": "14-day Studio trial; payment method required",
+    "trial": "14-day Studio trial; payment method required. NEWYEAR40: 40% off first invoice to Jan 8, 2027",
     "migration": "/cratekeys/migrating-from-lemon-squeezy",
     "migrationLabel": "Migrating from Lemon Squeezy? →",
     "compare": "/cratekeys/keygen-alternative",
