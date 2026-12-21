@@ -11,7 +11,7 @@ const faq=[
 ['What does Keygen count as an active licensed user?','Somebody you license to use your product, with activity in the last 90 days — validations, device activations, entitlement or meter use, and offline check-ins.'],
 ['Can I self-host either one?','Keygen CE (Community Edition) is free to self-host. CrateKeys is a hosted service with no self-hosted edition.'],
 ['What does the CrateKeys free tier include?','1 product and 50 licences, free — enough to issue and manage keys for a single product.'],
-['Does CrateKeys have a trial?','Yes — a 14-day Studio trial. A payment method is required. Studio is $24/mo or $240/yr.'],
+['Does CrateKeys have a trial?','Yes — a 14-day Studio trial. A payment method is required. Studio is $24/mo or $240/yr. Code NEWYEAR40 takes 40% off the first invoice until Jan 8, 2027.'],
 ];
 const org={'@type':'Organization','@id':'https://planet-x.co/#organization',name:'planet.X',url:'https://planet-x.co/'};
 const graph=[org,{'@type':'WebPage','@id':url+'#page',name:title,url,description,publisher:{'@id':org['@id']}},{'@type':'Article','@id':url+'#article',headline:'CrateKeys vs Keygen: a licence-key alternative from $24/mo',description,url,datePublished:'2026-12-02',author:{'@id':org['@id']},publisher:{'@id':org['@id']}},{'@type':'FAQPage',mainEntity:faq.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))}];

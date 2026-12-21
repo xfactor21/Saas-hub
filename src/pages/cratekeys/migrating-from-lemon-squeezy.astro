@@ -12,7 +12,7 @@ const faq=[
 ['Will my customers have to re-activate?','No. CrateKeys imports your existing keys, and they stay valid — customers keep using the software they already activated.'],
 ['What if Planet X disappears?','Export everything with one click — keys and customers are yours. The client SDKs are open source, so validation does not depend on Planet X staying in business.'],
 ['What does the CrateKeys free tier include?','1 product and 50 licences, free — enough to issue and manage keys for a single product.'],
-['Does CrateKeys have a trial?','Yes — a 14-day Studio trial. A payment method is required. Studio is $24/mo or $240/yr.'],
+['Does CrateKeys have a trial?','Yes — a 14-day Studio trial. A payment method is required. Studio is $24/mo or $240/yr. Code NEWYEAR40 takes 40% off the first invoice until Jan 8, 2027.'],
 ];
 const org={'@type':'Organization','@id':'https://planet-x.co/#organization',name:'planet.X',url:'https://planet-x.co/'};
 const graph=[org,{'@type':'WebPage','@id':url+'#page',name:title,url,description,publisher:{'@id':org['@id']}},{'@type':'Article','@id':url+'#article',headline:'Migrating off Lemon Squeezy? Keep your licence keys working.',description,url,datePublished:'2026-12-02',author:{'@id':org['@id']},publisher:{'@id':org['@id']}},{'@type':'FAQPage',mainEntity:faq.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))}];
@@ -34,7 +34,7 @@ const graph=[org,{'@type':'WebPage','@id':url+'#page',name:title,url,description
 <h1 id="headline">Migrating off Lemon Squeezy?<br/><span>Keep your licence keys working.</span></h1>
 <p class="intro">Lemon Squeezy is shutting down. If you sell software through it, your renewals stop on March 31, 2027 — and the successor it points you to has no licence keys at all. This page explains what is happening, how long a move takes, and how CrateKeys carries your existing keys across without making your customers re-activate.</p>
 <figure class="hero-img"><img src={ck.hero} alt="CrateKeys — software licence keys without lock-in." width="2048" height="1152" fetchpriority="high"/></figure>
-<p class="updated">Dates and prices checked December 2, 2026. CrateKeys prices are taken from the Planet X directory.</p>
+<p class="updated">Dates and prices checked December 21, 2026 against Lemon Squeezy's wind-down announcement and migration docs. CrateKeys prices are taken from the Planet X directory.</p>
 <h2>What is happening</h2>
 <p>Lemon Squeezy stopped accepting new sign-ups on November 16, 2026, and it will stop processing all transactions — including renewals — on <strong>March 31, 2027</strong>. There are no extensions. If your product renews through Lemon Squeezy, those renewals stop on that date.</p>
 <p>Lemon Squeezy announced the shutdown in its <a href="https://lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy" target="_blank" rel="noopener noreferrer">goodbye post</a> and published <a href="https://docs.lemonsqueezy.com/migration" target="_blank" rel="noopener noreferrer">migration documentation</a> for sellers who need to move.</p>
