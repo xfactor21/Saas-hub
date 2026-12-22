@@ -14,7 +14,7 @@ const faq=[
 ["Does Client Console have automated workflows?","No. Client Console does not offer Dubsado-style automated workflow sequences. If automated client journeys are core to how you work, Dubsado Premier fits that job better."],
 ["Can I try before paying?","Dubsado offers a 21-day Premier trial with no card required. Client Console lists no free tier \u2014 check its pricing page for current trial terms before subscribing."],
 ];
-const org={'@type':'Organization','@id':'https://planet-x.co/#organization',name:'planet.X',url:'https://planet-x.co/'};
+const org={'@type':'Organization','@id':'https://www.planet-x.co/#organization',name:'planet.X',url:'https://www.planet-x.co/'};
 const graph=[org,{'@type':'WebPage','@id':url+'#page',name:title,url,description,publisher:{'@id':org['@id']}},{'@type':'Article','@id':url+'#article',headline:title,description,url,datePublished:'2026-12-21',dateModified:'2026-12-21',author:{'@id':org['@id']},publisher:{'@id':org['@id']}},{'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'planet.X Business Software',item:origin},{'@type':'ListItem',position:2,name:'Guides',item:origin+'#guides'},{'@type':'ListItem',position:3,name:title,item:url}]},{'@type':'FAQPage',mainEntity:faq.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))}];
 ---
 <!doctype html>

@@ -12,4 +12,4 @@ test('seven official planet.X Business Software product domains, no Vercel app c
     assert.equal(destination.hostname, expected.get(p.id),p.id+' '+key);
   }
 });
-test('hash-routed products link pricing via #/pricing and JSON-LD Organization is non-www',()=>{for(const id of ['cratekeys','formforge','relaydesk','statuspost']){const p=products.find(x=>x.id===id);assert.ok(p.pricing.includes('#/pricing'),id+' pricing: '+p.pricing)}assert.ok(page.includes('https://planet-x.co/#organization'));assert.ok(!page.includes('https://www.planet-x.co/#organization'));assert.ok(page.includes('https://software.planet-x.co/og.png'))});
+test('hash-routed products link pricing via #/pricing and JSON-LD Organization is www',()=>{for(const id of ['cratekeys','formforge','relaydesk','statuspost']){const p=products.find(x=>x.id===id);assert.ok(p.pricing.includes('#/pricing'),id+' pricing: '+p.pricing)}assert.ok(page.includes('https://www.planet-x.co/#organization'));assert.ok(!page.includes('https://planet-x.co/#organization'));assert.ok(page.includes('https://software.planet-x.co/og.png'))});

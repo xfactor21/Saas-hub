@@ -14,7 +14,7 @@ const faq=[
 ["Does Ledgerloop do automatic bank reconciliation?","No. Ledgerloop does not do automatic bank reconciliation, and it is not accounting software. Payments are recorded externally. If reconciliation is the job, keep your accounting system \u2014 Ledgerloop is the follow-up layer, not the ledger."],
 ["Is there a free plan or trial?","Ledgerloop lists no free tier \u2014 check its pricing page for current trial terms. Planet.X store purchases carry a 7-day refund; confirm current SaaS terms before subscribing."],
 ];
-const org={'@type':'Organization','@id':'https://planet-x.co/#organization',name:'planet.X',url:'https://planet-x.co/'};
+const org={'@type':'Organization','@id':'https://www.planet-x.co/#organization',name:'planet.X',url:'https://www.planet-x.co/'};
 const graph=[org,{'@type':'WebPage','@id':url+'#page',name:title,url,description,publisher:{'@id':org['@id']}},{'@type':'Article','@id':url+'#article',headline:title,description,url,datePublished:'2026-12-21',dateModified:'2026-12-21',author:{'@id':org['@id']},publisher:{'@id':org['@id']}},{'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'planet.X Business Software',item:origin},{'@type':'ListItem',position:2,name:'Guides',item:origin+'#guides'},{'@type':'ListItem',position:3,name:title,item:url}]},{'@type':'FAQPage',mainEntity:faq.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))}];
 ---
 <!doctype html>

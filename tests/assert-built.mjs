@@ -2,9 +2,9 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 const html=readFileSync('dist/index.html','utf8');
 const products=JSON.parse(readFileSync('src/data/products.json','utf8'));
-const required=['rel="canonical"','href="https://software.planet-x.co/"','name="description"','name="robots"','property="og:image" content="https://software.planet-x.co/og.png"','name="twitter:card"','application/ld+json','CollectionPage','ItemList','SoftwareApplication','FAQPage','https://planet-x.co/#organization'];
+const required=['rel="canonical"','href="https://software.planet-x.co/"','name="description"','name="robots"','property="og:image" content="https://software.planet-x.co/og.png"','name="twitter:card"','application/ld+json','CollectionPage','ItemList','SoftwareApplication','FAQPage','https://www.planet-x.co/#organization'];
 for(const value of required) assert.ok(html.includes(value), 'missing rendered SEO/metadata: '+value);
-assert.ok(!html.includes('https://www.planet-x.co/#organization'), 'JSON-LD Organization must use the non-www planet-x.co URL');
+assert.ok(!html.includes('https://planet-x.co/#organization'), 'JSON-LD Organization must use the www planet-x.co URL');
 assert.ok(!html.includes('saas.planet-x.co'), 'stale saas.planet-x.co reference in rendered homepage');
 assert.equal(products.length,7);
 for(const p of products){assert.ok(html.includes(p.name),'missing card '+p.name);assert.ok(html.includes(p.home),'missing link '+p.home)}
