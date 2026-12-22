@@ -25,7 +25,11 @@
     "monthly": 19,
     "annual": 190,
     "free": "",
-    "trial": ""
+    "trial": "",
+    "compare": "/client-console/honeybook-alternative",
+    "compareLabel": "Client Console vs HoneyBook →",
+    "migration": "/client-console/dubsado-alternative",
+    "migrationLabel": "Client Console vs Dubsado →"
   },
   {
     "id": "dispatchloop",
@@ -87,7 +91,11 @@
     "monthly": 19,
     "annual": 190,
     "free": "",
-    "trial": ""
+    "trial": "",
+    "compare": "/ledgerloop/chaser-alternative",
+    "compareLabel": "Ledgerloop vs Chaser →",
+    "migration": "/ledgerloop/quickbooks-alternative",
+    "migrationLabel": "Ledgerloop vs QuickBooks →"
   },
   {
     "id": "formforge",
@@ -211,6 +219,10 @@
     "monthly": 29,
     "annual": 290,
     "free": "Hobby: 3 monitors, 25 subscribers",
-    "trial": "14-day Team trial; payment method required"
+    "trial": "14-day Team trial; payment method required",
+    "compare": "/statuspost/uptimerobot-alternative",
+    "compareLabel": "StatusPost vs UptimeRobot →",
+    "migration": "/statuspost/better-stack-alternative",
+    "migrationLabel": "StatusPost vs Better Stack →"
   }
 ]

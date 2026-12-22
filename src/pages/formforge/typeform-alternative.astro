@@ -15,7 +15,7 @@ const faq=[
 ['Does FormForge have a trial?','Yes — a 14-day Pro trial. A payment method is required. Pro is $19/mo or $190/yr.'],
 ];
 const org={'@type':'Organization','@id':'https://planet-x.co/#organization',name:'planet.X',url:'https://planet-x.co/'};
-const graph=[org,{'@type':'WebPage','@id':url+'#page',name:title,url,description,publisher:{'@id':org['@id']}},{'@type':'Article','@id':url+'#article',headline:'FormForge vs Typeform: conditional forms from $19/mo',description,url,datePublished:'2026-12-03',author:{'@id':org['@id']},publisher:{'@id':org['@id']}},{'@type':'FAQPage',mainEntity:faq.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))}];
+const graph=[org,{'@type':'WebPage','@id':url+'#page',name:title,url,description,publisher:{'@id':org['@id']}},{'@type':'Article','@id':url+'#article',headline:'FormForge vs Typeform: conditional forms from $19/mo',description,url,datePublished:'2026-12-03',author:{'@id':org['@id']},publisher:{'@id':org['@id']}},{'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'planet.X Business Software',item:origin},{'@type':'ListItem',position:2,name:'Guides',item:origin+'#guides'},{'@type':'ListItem',position:3,name:title,item:url}]},{'@type':'FAQPage',mainEntity:faq.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))}];
 ---
 <!doctype html>
 <html lang="en">
