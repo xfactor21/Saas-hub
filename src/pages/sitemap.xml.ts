@@ -11,6 +11,7 @@ export function GET() {
     if (p.compare) urls.push([ORIGIN + p.compare, '0.8']);
     if (p.migration) urls.push([ORIGIN + p.migration, '0.8']);
   }
+  for (const extra of ['/cratekeys/polar-alternative','/cratekeys/paddle-alternative','/cratekeys/trust']) urls.push([ORIGIN + extra, '0.8']);
   const body =
     '<?xml version="1.0" encoding="UTF-8"?>' +
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
