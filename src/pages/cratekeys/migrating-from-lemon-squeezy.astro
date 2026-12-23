@@ -10,7 +10,7 @@ const faq=[
 ['Do my existing Lemon Squeezy keys stop working on March 31, 2027?','Lemon Squeezy says it will stop processing all transactions, including renewals, on that date. Rather than find out what that means for key validation after the fact, migrate now: CrateKeys imports your existing keys so they keep working under the new system.'],
 ['How long does the move take?','Plan on four to eight weeks: export, import, wiring CrateKeys into your app, and testing activations before the old system stops. Starting by mid-January 2027 leaves room to spare.'],
 ['Will my customers have to re-activate?','No. CrateKeys imports your existing keys, and they stay valid — customers keep using the software they already activated.'],
-['What if Planet X disappears?','Export everything with one click — keys and customers are yours. The client SDKs are open source, so validation does not depend on Planet X staying in business.'],
+['What if Planet X disappears?','Export everything with one click — keys, customers and activation records are yours, in JSON and CSV, so you can move to another system or validate the keys you hold yourself.'],
 ['What does the CrateKeys free tier include?','1 product and 50 licences, free — enough to issue and manage keys for a single product.'],
 ['Does CrateKeys have a trial?','Yes — a 14-day Studio trial. A payment method is required. Studio is $24/mo or $240/yr. Code NEWYEAR40 takes 40% off the first invoice until Jan 8, 2027.'],
 ];
@@ -48,9 +48,7 @@ const graph=[org,{'@type':'WebPage','@id':url+'#page',name:title,url,description
 <li><strong>Your customers' keys keep working.</strong> Existing keys stay valid under CrateKeys, so customers do not need to re-activate.</li>
 <li><strong>One-click full export.</strong> Export all of your keys and customers at any time. You are never locked in.</li>
 <li><strong>Fail-open SDK grace periods.</strong> If a validation request fails, the client SDKs fail open for a grace period instead of locking paying customers out.</li>
-<li><strong>Open-source client SDKs.</strong> The code your app uses to validate licences is open source.</li>
-<li><strong>Public status page.</strong> CrateKeys' own status is public, so you can see its health before your customers do.</li>
-<li><strong>An honest note on continuity.</strong> If Planet X ever disappeared, your exported keys and customers are yours, and the open-source SDKs keep validating against keys you hold. That is the point of the export: your business does not depend on us staying in business.</li>
+<li><strong>An honest note on continuity.</strong> If Planet X ever disappeared, your exported keys, customers and activation records are yours, and the fail-open grace window keeps activated apps running while you move validation elsewhere. That is the point of the export: your business does not depend on us staying in business. See the <a href="/cratekeys/trust">trust page</a> for the full continuity picture.</li>
 </ul>
 <h2>What it costs</h2>
 <div class="pricebox">
