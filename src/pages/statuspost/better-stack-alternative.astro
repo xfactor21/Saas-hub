@@ -14,7 +14,7 @@ const faq=[
 ["Does StatusPost do on-call or logs?","No. StatusPost monitors endpoints and publishes status. No on-call rotations, no log management, no traces. If those are core requirements, Better Stack is the stronger tool."],
 ["Can I try StatusPost before paying?","Yes. Hobby is free (3 monitors, 25 subscribers), and Team has a 14-day trial with a payment method required."],
 ];
-const org={'@type':'Organization','@id':'https://planet-x.co/#organization',name:'planet.X',url:'https://planet-x.co/'};
+const org={'@type':'Organization','@id':'https://www.planet-x.co/#organization',name:'planet.X',url:'https://www.planet-x.co/'};
 const graph=[org,{'@type':'WebPage','@id':url+'#page',name:title,url,description,publisher:{'@id':org['@id']}},{'@type':'Article','@id':url+'#article',headline:title,description,url,datePublished:'2026-12-21',dateModified:'2026-12-21',author:{'@id':org['@id']},publisher:{'@id':org['@id']}},{'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'planet.X Business Software',item:origin},{'@type':'ListItem',position:2,name:'Guides',item:origin+'#guides'},{'@type':'ListItem',position:3,name:title,item:url}]},{'@type':'FAQPage',mainEntity:faq.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))}];
 ---
 <!doctype html>
