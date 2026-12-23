@@ -4,7 +4,7 @@ test('seven official planet.X Business Software product domains, no Vercel app c
   const expected = new Map([
     ['client-console','console.planet-x.co'],['dispatchloop','dispatchloop.planet-x.co'],
     ['ledgerloop','ledgerloop.planet-x.co'],['formforge','formforge.planet-x.co'],
-    ['cratekeys','cratekeys.planet-x.co'],['relaydesk','relaydesk.planet-x.co'],
+    ['cratekeys','cratekeys.net'],['relaydesk','relaydesk.planet-x.co'],
     ['statuspost','statuspost.planet-x.co']
   ]);
   for (const p of products) for (const key of ['home','app','pricing']) {
