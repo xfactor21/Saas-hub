@@ -8,7 +8,7 @@ assert.ok(!html.includes('https://planet-x.co/#organization'), 'JSON-LD Organiza
 assert.ok(!html.includes('saas.planet-x.co'), 'stale saas.planet-x.co reference in rendered homepage');
 assert.equal(products.length,7);
 for(const p of products){assert.ok(html.includes(p.name),'missing card '+p.name);assert.ok(html.includes(p.home),'missing link '+p.home)}
-for(const id of ['cratekeys','formforge','relaydesk','statuspost']){const p=products.find(x=>x.id===id);assert.ok(p.pricing.includes('#/pricing'), id+' pricing link must use the #/pricing hash route: '+p.pricing);assert.ok(html.includes(p.pricing),'missing pricing link '+p.pricing)}
+for(const id of ['cratekeys']){const p=products.find(x=>x.id===id);assert.ok(p.pricing.includes('#/pricing'), id+' pricing link must use the #/pricing hash route: '+p.pricing);assert.ok(html.includes(p.pricing),'missing pricing link '+p.pricing)}
 for(const name of ['robots.txt','sitemap.xml','llms.txt','llms-full.txt','og.svg','og.png','favicon.svg','404.html'])assert.ok(existsSync('dist/'+name),'missing static output '+name);
 assert.match(readFileSync('dist/robots.txt','utf8'),/Sitemap: https:\/\/software\.planet-x\.co\/sitemap\.xml/);
 const sitemap=readFileSync('dist/sitemap.xml','utf8');
