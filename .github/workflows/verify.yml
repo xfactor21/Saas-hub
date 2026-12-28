@@ -36,7 +36,7 @@ jobs:
           for (const name of ['robots.txt', 'sitemap.xml', 'llms.txt', 'llms-full.txt','og.svg']) {
             assert.ok(existsSync('dist/' + name), name);
           }
-          assert.ok(html.includes('https://saas.planet-x.co/'));
+          assert.ok(html.includes('https://software.planet-x.co/'));
           assert.ok(html.includes('application/ld+json'));
           console.log('Seven-app render + SEO smoke test PASS');
           NODE
